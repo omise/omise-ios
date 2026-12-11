@@ -735,7 +735,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				75D13E0F2B8678530073A831 /* OmiseSwiftUIKit in Frameworks */,
-				2F6FF8F52FACB8530023AC0B /* ThreeDS_SDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1832,7 +1831,6 @@
 			name = ExampleApp;
 			packageProductDependencies = (
 				75D13E0E2B8678530073A831 /* OmiseSwiftUIKit */,
-				2F6FF8F42FACB8530023AC0B /* ThreeDS_SDK */,
 			);
 			productName = ExampleApp;
 			productReference = 22D4809D1D0EB29C00544CE1 /* ExampleApp.app */;
@@ -2975,11 +2973,6 @@
 
 /* Begin XCSwiftPackageProductDependency section */
 		2F2175062FAB43BA00DCD390 /* ThreeDS_SDK */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 2F2175052FAB43BA00DCD390 /* XCRemoteSwiftPackageReference "omise-ios-3ds" */;
-			productName = ThreeDS_SDK;
-		};
-		2F6FF8F42FACB8530023AC0B /* ThreeDS_SDK */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 2F2175052FAB43BA00DCD390 /* XCRemoteSwiftPackageReference "omise-ios-3ds" */;
 			productName = ThreeDS_SDK;
